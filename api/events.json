@@ -7542,5 +7542,28 @@
     "province": "ON",
     "updatedAt": "2026-12-21T22:32:36.168Z",
     "createdAt": "2026-12-21T22:32:36.168Z"
+  },
+  {
+    "id": "evw-20261228-01",
+    "title": "Befriending Grief",
+    "description": "Befriending Grief — via Eventbrite (verify details at source link).",
+    "date": "2027-01-23",
+    "location": "Vitality BioMed, Calgary, AB",
+    "category": "info-session",
+    "tags": [
+      "seniors",
+      "public"
+    ],
+    "userBases": [
+      "seniors",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/befriending-grief-tickets-2006901403121",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-23",
+    "province": "AB",
+    "updatedAt": "2026-12-28T18:57:25.519Z",
+    "createdAt": "2026-12-28T18:57:25.519Z"
   }
 ]
