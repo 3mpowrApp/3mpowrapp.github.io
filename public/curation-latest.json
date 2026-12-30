@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "timestamp": "2026-12-29T19:43:24.129Z",
+  "date": "2026-12-30",
+  "timestamp": "2026-12-30T19:10:35.646Z",
   "count": 3,
   "minScore": 3.5,
   "items": [
@@ -9,21 +9,21 @@
       "link": "https://linktr.ee/thedisabilitybulletin",
       "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
       "score": 10,
-      "pubDate": "2026-12-29T19:43:24.126Z"
+      "pubDate": "2026-12-30T19:10:35.642Z"
     },
     {
-      "title": "Canada’s deportation machine is looking more and more like ICE",
-      "link": "https://rabble.ca/politics/canadian-politics/canadas-deportation-machine-is-looking-more-and-more-like-ice/",
+      "title": "That time Nate Glubish, now at centre of massive stolen-data debacle, lectured Ottawa about Alberta’s security guidelines",
+      "link": "https://rabble.ca/general/that-time-nate-glubish-now-at-centre-of-massive-stolen-data-debacle-lectured-ottawa-about-albertas-security-guidelines/",
       "description": "",
-      "score": 10.5,
-      "pubDate": "Mon, 21 Dec 2026 19:22:56 +0000"
+      "score": 6.7,
+      "pubDate": "Mon, 21 Dec 2026 21:09:15 +0000"
     },
     {
-      "title": "Alberta government admits 350,000 citizens or more may have had their personal data stolen",
-      "link": "https://rabble.ca/general/alberta-government-admits-350000-citizens-or-more-may-have-had-their-personal-data-stolen/",
+      "title": "Canadian labour groups  declare goods from Israel/Palestine ‘hot cargo.' When do the picket lines go up?",
+      "link": "https://rabble.ca/columnists/canadian-labour-groups-declare-goods-from-israel-palestine-hot-cargo-when-do-the-picket-lines-go-up/",
       "description": "",
-      "score": 8.1,
-      "pubDate": "Mon, 21 Dec 2026 20:26:58 +0000"
+      "score": 3.9000000000000004,
+      "pubDate": "Tue, 22 Dec 2026 16:22:11 +0000"
     }
   ]
 }
