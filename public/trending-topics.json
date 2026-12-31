@@ -1,315 +1,327 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-30T19:10:35.643Z",
+  "lastUpdated": "2026-12-31T19:38:06.425Z",
   "keywords": {
     "government": {
       "totalMentions": 2373,
-      "recentMentions": 7.933636919533535,
+      "recentMentions": 6.4287360629805645,
       "firstSeen": "2025-10-21T20:00:36.099Z",
       "lastSeen": "2026-12-29T19:43:24.127Z",
       "peakMentions": 260.05867811573466
     },
     "ADA": {
-      "totalMentions": 3731,
-      "recentMentions": 52.103648161670975,
+      "totalMentions": 3737,
+      "recentMentions": 52.79897997945355,
       "firstSeen": "2025-10-21T20:00:36.099Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 385.1800150883065
     },
     "canada": {
-      "totalMentions": 3510,
-      "recentMentions": 51.69301880141773,
+      "totalMentions": 3516,
+      "recentMentions": 52.43015676097489,
       "firstSeen": "2025-10-21T20:00:36.099Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 362.22243063764097
     },
     "community": {
-      "totalMentions": 710,
-      "recentMentions": 10.343602115991633,
+      "totalMentions": 711,
+      "recentMentions": 10.290520825714895,
       "firstSeen": "2025-10-21T20:00:36.099Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 38.497704201580135
     },
     "disability": {
-      "totalMentions": 786,
-      "recentMentions": 21.254215068494084,
+      "totalMentions": 788,
+      "recentMentions": 21.090325160785348,
       "firstSeen": "2026-01-25T21:52:32.020Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 53.84437346241021
     },
     "advocacy": {
-      "totalMentions": 390,
-      "recentMentions": 11.079687490843684,
+      "totalMentions": 391,
+      "recentMentions": 10.95166540841248,
       "firstSeen": "2026-01-25T21:52:32.020Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 27.06372376707232
     },
     "disability rights": {
-      "totalMentions": 382,
-      "recentMentions": 9.982053286192501,
+      "totalMentions": 383,
+      "recentMentions": 9.96578125287609,
       "firstSeen": "2026-01-25T21:52:32.020Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 27.06372376707232
     },
     "update": {
-      "totalMentions": 1260,
-      "recentMentions": 21.896483924635145,
+      "totalMentions": 1262,
+      "recentMentions": 21.66720467691265,
       "firstSeen": "2026-01-25T21:52:32.020Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 115.08233365952402
     },
     "news": {
-      "totalMentions": 828,
-      "recentMentions": 21.17813659109409,
+      "totalMentions": 830,
+      "recentMentions": 21.02199222698267,
       "firstSeen": "2026-01-25T21:52:32.020Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 56.44954545842147
     },
     "alberta": {
       "totalMentions": 320,
-      "recentMentions": 14.634585847621954,
+      "recentMentions": 13.144639852575148,
       "firstSeen": "2026-05-04T14:08:03.016Z",
       "lastSeen": "2026-12-30T19:10:35.643Z",
       "peakMentions": 21.54224728245191
     },
     "public": {
-      "totalMentions": 78,
-      "recentMentions": 2.8347839630802216,
+      "totalMentions": 80,
+      "recentMentions": 3.8456055898963797,
       "firstSeen": "2026-10-13T19:00:52.802Z",
-      "lastSeen": "2026-12-27T17:52:38.810Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 13.058624155251735
     },
     "report": {
       "totalMentions": 50,
-      "recentMentions": 3.8317767834629013,
+      "recentMentions": 2.823894043993507,
       "firstSeen": "2026-10-28T18:01:31.308Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 7.458300481088183
     },
     "app": {
       "totalMentions": 41,
-      "recentMentions": 0.7257881026094042,
+      "recentMentions": 0.47252933440497824,
       "firstSeen": "2026-11-07T17:34:20.336Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 14.395320317455939
     },
     "cost": {
       "totalMentions": 30,
-      "recentMentions": 3.505350341086081,
+      "recentMentions": 2.5833284425711724,
       "firstSeen": "2026-11-11T19:21:56.012Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 5.79757508779606
     },
     "canadian": {
-      "totalMentions": 92,
-      "recentMentions": 9.148342770300534,
+      "totalMentions": 96,
+      "recentMentions": 12.216950736808887,
       "firstSeen": "2026-11-12T19:40:21.495Z",
-      "lastSeen": "2026-12-30T19:10:35.643Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 18.704527460575108
     },
     "economic": {
       "totalMentions": 23,
-      "recentMentions": 2.2108468367174448,
+      "recentMentions": 1.6293217395471815,
       "firstSeen": "2026-11-12T19:40:21.495Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 4.463482702648757
     },
     "federal": {
       "totalMentions": 41,
-      "recentMentions": 0.8928044169524275,
+      "recentMentions": 0.5812664541890341,
       "firstSeen": "2026-11-12T19:40:21.495Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 9.421056453672891
     },
     "ruling": {
-      "totalMentions": 7,
-      "recentMentions": 0.3974589642016118,
+      "totalMentions": 8,
+      "recentMentions": 1.2101463745806567,
       "firstSeen": "2026-12-08T23:15:59.735Z",
-      "lastSeen": "2026-12-25T18:28:04.293Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 2.9618197102073927
     },
     "quebec": {
-      "totalMentions": 6,
-      "recentMentions": 1.0032780876233522,
+      "totalMentions": 7,
+      "recentMentions": 1.7393831050743958,
       "firstSeen": "2026-12-11T05:29:32.694Z",
-      "lastSeen": "2026-12-28T22:06:40.061Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 2.0060424273204607
     },
     "policy": {
       "totalMentions": 7,
-      "recentMentions": 2.140187224979862,
+      "recentMentions": 1.5772479189640507,
       "firstSeen": "2026-12-12T05:26:12.259Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 2.867985197135357
     },
     "social": {
-      "totalMentions": 5,
-      "recentMentions": 0.8292410898291039,
+      "totalMentions": 6,
+      "recentMentions": 1.5398831130317954,
       "firstSeen": "2026-12-15T09:41:45.857Z",
-      "lastSeen": "2026-12-27T17:52:38.810Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 2.1833965783384244
     },
     "benefits": {
       "totalMentions": 3,
-      "recentMentions": 0.8438282790330955,
+      "recentMentions": 0.5493802028581785,
       "firstSeen": "2026-12-19T16:40:52.724Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 1.6400874741513904
     },
     "data": {
       "totalMentions": 9,
-      "recentMentions": 4.105359288883341,
+      "recentMentions": 3.6873929935341714,
       "firstSeen": "2026-12-19T16:40:52.724Z",
       "lastSeen": "2026-12-30T19:10:35.643Z",
       "peakMentions": 4.340937162588157
     },
     "information": {
       "totalMentions": 3,
-      "recentMentions": 0.8245869926281811,
+      "recentMentions": 0.6076936180851474,
       "firstSeen": "2026-12-20T16:59:17.404Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 1.884666261378204
     },
-    "resource": {
-      "totalMentions": 1,
-      "recentMentions": 0.10742927314118138,
-      "firstSeen": "2026-12-24T18:26:31.285Z",
-      "lastSeen": "2026-12-24T18:26:31.285Z",
-      "peakMentions": 1
-    },
     "research": {
       "totalMentions": 1,
-      "recentMentions": 0.20228474076479488,
+      "recentMentions": 0.10695294038744244,
       "firstSeen": "2026-12-25T18:28:04.293Z",
       "lastSeen": "2026-12-25T18:28:04.293Z",
       "peakMentions": 1
     },
     "program": {
       "totalMentions": 2,
-      "recentMentions": 0.6703881680745856,
+      "recentMentions": 0.3921232473940882,
       "firstSeen": "2026-12-26T17:28:33.968Z",
       "lastSeen": "2026-12-26T17:28:33.968Z",
       "peakMentions": 2
     },
     "accessibility": {
       "totalMentions": 1,
-      "recentMentions": 0.3351940840372928,
+      "recentMentions": 0.1960616236970441,
       "firstSeen": "2026-12-26T17:28:33.968Z",
       "lastSeen": "2026-12-26T17:28:33.968Z",
       "peakMentions": 1
     },
     "ableism": {
       "totalMentions": 1,
-      "recentMentions": 0.3351940840372928,
+      "recentMentions": 0.1960616236970441,
       "firstSeen": "2026-12-26T17:28:33.968Z",
       "lastSeen": "2026-12-26T17:28:33.968Z",
       "peakMentions": 1
     },
     "equity": {
       "totalMentions": 1,
-      "recentMentions": 0.5145019959802493,
+      "recentMentions": 0.3349700619733331,
       "firstSeen": "2026-12-27T17:52:38.810Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 1
     },
     "inclusion": {
       "totalMentions": 1,
-      "recentMentions": 0.5145019959802493,
+      "recentMentions": 0.3349700619733331,
       "firstSeen": "2026-12-27T17:52:38.810Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 1
     },
     "service": {
       "totalMentions": 2,
-      "recentMentions": 1.0290039919604985,
+      "recentMentions": 0.6699401239466662,
       "firstSeen": "2026-12-27T17:52:38.810Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 2
     },
     "ontario": {
       "totalMentions": 1,
-      "recentMentions": 0.5145019959802493,
+      "recentMentions": 0.3349700619733331,
       "firstSeen": "2026-12-27T17:52:38.810Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 1
     },
     "online": {
       "totalMentions": 1,
-      "recentMentions": 0.5145019959802493,
+      "recentMentions": 0.3349700619733331,
       "firstSeen": "2026-12-27T17:52:38.810Z",
       "lastSeen": "2026-12-27T17:52:38.810Z",
       "peakMentions": 1
     },
     "health": {
       "totalMentions": 2,
-      "recentMentions": 1.4924674137910858,
+      "recentMentions": 1.099899623289172,
       "firstSeen": "2026-12-28T22:06:40.061Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 2
     },
     "medical": {
       "totalMentions": 1,
-      "recentMentions": 0.7462337068955429,
+      "recentMentions": 0.549949811644586,
       "firstSeen": "2026-12-28T22:06:40.061Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 1
     },
     "care": {
       "totalMentions": 2,
-      "recentMentions": 1.4924674137910858,
+      "recentMentions": 1.099899623289172,
       "firstSeen": "2026-12-28T22:06:40.061Z",
       "lastSeen": "2026-12-28T22:06:40.061Z",
       "peakMentions": 2
     },
     "UBI": {
       "totalMentions": 1,
-      "recentMentions": 1,
+      "recentMentions": 0.8981900813210293,
       "firstSeen": "2026-12-30T19:10:35.643Z",
       "lastSeen": "2026-12-30T19:10:35.643Z",
       "peakMentions": 1
     },
     "guide": {
       "totalMentions": 1,
-      "recentMentions": 1,
+      "recentMentions": 0.8981900813210293,
       "firstSeen": "2026-12-30T19:10:35.643Z",
       "lastSeen": "2026-12-30T19:10:35.643Z",
+      "peakMentions": 1
+    },
+    "saskatchewan": {
+      "totalMentions": 1,
+      "recentMentions": 1,
+      "firstSeen": "2026-12-31T19:38:06.424Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
+      "peakMentions": 1
+    },
+    "tax": {
+      "totalMentions": 1,
+      "recentMentions": 1,
+      "firstSeen": "2026-12-31T19:38:06.424Z",
+      "lastSeen": "2026-12-31T19:38:06.424Z",
       "peakMentions": 1
     }
   },
   "currentTrending": [
     {
       "keyword": "ADA",
-      "mentions": 52.1,
+      "mentions": 52.8,
       "velocity": "declining"
     },
     {
       "keyword": "canada",
-      "mentions": 51.7,
+      "mentions": 52.4,
       "velocity": "declining"
     },
     {
       "keyword": "update",
-      "mentions": 21.9,
+      "mentions": 21.7,
       "velocity": "declining"
     },
     {
       "keyword": "disability",
-      "mentions": 21.3,
+      "mentions": 21.1,
       "velocity": "declining"
     },
     {
       "keyword": "news",
-      "mentions": 21.2,
+      "mentions": 21,
       "velocity": "declining"
     },
     {
       "keyword": "alberta",
-      "mentions": 14.6,
+      "mentions": 13.1,
+      "velocity": "declining"
+    },
+    {
+      "keyword": "canadian",
+      "mentions": 12.2,
       "velocity": "declining"
     },
     {
       "keyword": "advocacy",
-      "mentions": 11.1,
+      "mentions": 11,
       "velocity": "declining"
     },
     {
@@ -323,29 +335,19 @@
       "velocity": "declining"
     },
     {
-      "keyword": "canadian",
-      "mentions": 9.1,
-      "velocity": "declining"
-    },
-    {
       "keyword": "government",
-      "mentions": 7.9,
+      "mentions": 6.4,
       "velocity": "declining"
     },
     {
-      "keyword": "data",
-      "mentions": 4.1,
-      "velocity": "steady"
-    },
-    {
-      "keyword": "report",
+      "keyword": "public",
       "mentions": 3.8,
       "velocity": "declining"
     },
     {
-      "keyword": "cost",
-      "mentions": 3.5,
-      "velocity": "declining"
+      "keyword": "data",
+      "mentions": 3.7,
+      "velocity": "steady"
     }
   ]
 }
