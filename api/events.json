@@ -7703,5 +7703,26 @@
     "province": "ON",
     "updatedAt": "2027-01-01T21:32:38.309Z",
     "createdAt": "2027-01-01T21:32:38.309Z"
+  },
+  {
+    "id": "evw-20270101-11",
+    "title": "5@8 de janvier du CRFTQMM",
+    "description": "5 à 8 / meet-up of the Conseil régional FTQ du Montréal métropolitain (CRFTQMM) — FR event, titles verbatim; Lissa verifies FR. Via ftq.qc.ca mobilisations page (verify details at source link).",
+    "date": "2027-01-12",
+    "location": "Montréal, QC",
+    "category": "public-meeting",
+    "tags": [
+      "advocates"
+    ],
+    "userBases": [
+      "advocates"
+    ],
+    "url": "https://ftq.qc.ca/58-de-janvier-du-crftqmm-3/",
+    "source": "ftq.qc.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-12",
+    "province": "QC",
+    "updatedAt": "2027-01-01T22:39:15.561Z",
+    "createdAt": "2027-01-01T22:39:15.561Z"
   }
 ]
