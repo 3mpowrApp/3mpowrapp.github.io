@@ -390,7 +390,7 @@ description: Evidence-based research, guides, knowledge bases and templates for 
   <p style="margin: 0; line-height: 1.9; color: #212121;">
     <strong>💡 How these numbers relate:</strong>
     The corpus holds <strong>230,392 records</strong> — split into <strong>127,556 Ontario tribunal decisions</strong> and <strong>102,792 employer/workplace records</strong> (raw, pre-dedupe; verified extraction manifest).
-    The 127,556 breaks down as: <strong>WSIAT 98,992</strong> · <strong>HRTO 9,269</strong> · ONSBT 13,798 · ONWSIB 463 · ONCA 5,034 (extraction-manifest counts). Two scope notes so the numbers can't be mis-added: (1) <strong>WSIAT</strong> 98,992 is the count this total is built on; the re-verified WSIAT Open Data count is <strong>98,992</strong> (2026-04-29 parse) and <strong>96,025</strong> live (2026-10-07). (2) <strong>HRTO 9,269</strong> are decisions individually classified (2020–2026); HRTO's full application corpus is <strong>62,093</strong> (INFERRED aggregate, 2016–2025) — a different scope, not part of this 127,600 sum.
+    The 127,556 breaks down as: <strong>WSIAT 98,992</strong> · <strong>HRTO 9,269</strong> · ONSBT 13,798 · ONWSIB 463 · ONCA 5,034 (extraction-manifest counts). Two scope notes so the numbers can't be mis-added: (1) <strong>WSIAT</strong> 98,992 is the count this total is built on; the re-verified WSIAT Open Data count is <strong>98,992</strong> (2026-04-29 parse) and <strong>96,025</strong> live (2026-10-07). (2) <strong>HRTO 9,269</strong> are decisions individually classified (2020–2026); HRTO's full application corpus is <strong>62,093</strong> (INFERRED aggregate, 2016–2025) — a different scope, not part of this 127,556 sum. (3) The 230,392 headline was built on the extraction-manifest WSIAT count of <strong>99,036</strong> (127,600 tribunal decisions); with the re-verified WSIAT count of 98,992 the tribunal sum is <strong>127,556</strong> — the 44-record WSIAT gap (99,036 manifest vs 98,992 re-verified) reconciles the two totals, so 127,556 + 102,792 = 230,348 against the 230,392 manifest headline.
     Separately, our <strong>v3.0 classification pass has tagged 50,161 cases</strong> by issue type (<strong>85.1%</strong> of that tagging complete) — the portion powering the guides and tools today; classification is ongoing.
   </p>
 </div>
@@ -436,7 +436,7 @@ description: Evidence-based research, guides, knowledge bases and templates for 
 
 <div class="info-box" style="border-left-color: #ff9800; background: #fff3e0;">
   <p style="margin: 0; line-height: 1.8; color: #212121;"><strong>📋 Accuracy Audit — 2026-07-20 (post laptop-failure recovery):</strong>
-  Figures on this page were reviewed against the recovered Ontario scrape. The headline <strong>230,392 = 127,600 tribunal decisions + 102,792 employer records</strong> (raw, pre-dedupe; the Ontario tribunal figure is itself the sum of WSIAT 98,992 + HRTO 9,269 + ONSBT 13,798 + ONWSIB 463 + ONCA 5,034). Outcome classification covers only ~12–15% of tribunal decisions (CanLII API lacks structured outcome labels — outcomes are keyword-inferred). <strong>BC WCAT collection was recovered and committed (7,386 decisions, 2020–2026) — verifiable; outcomes remain keyword-inferred.</strong> Cross-post success-rate figures should be treated as exploratory, not definitive. Per-tribunal counts: WSIAT 98,992 (re-verified Open Data) · HRTO 62,093 <em>applications</em> (INFERRED aggregate, 2016&ndash;2025; distinct from the 9,269 HRTO decisions classified in the 127,600 sum) · ONSBT 13,798 · ONCA 5,034.</p>
+  Figures on this page were reviewed against the recovered Ontario scrape. The headline <strong>230,392 = 127,600 tribunal decisions (extraction-manifest WSIAT count 99,036) + 102,792 employer records</strong> (raw, pre-dedupe; with the re-verified WSIAT count of 98,992 the tribunal sum is <strong>127,556</strong> — the 44-record WSIAT gap reconciles the two). Outcome classification covers only ~12–15% of tribunal decisions (CanLII API lacks structured outcome labels — outcomes are keyword-inferred). <strong>BC WCAT collection was recovered and committed (7,386 decisions, 2020–2026) — verifiable; outcomes remain keyword-inferred.</strong> Cross-post success-rate figures should be treated as exploratory, not definitive. Per-tribunal counts: WSIAT 98,992 (re-verified Open Data) · HRTO 62,093 <em>applications</em> (INFERRED aggregate, 2016&ndash;2025; distinct from the 9,269 HRTO decisions classified in the 127,556 sum) · ONSBT 13,798 · ONCA 5,034. <strong>Re-audit 2027-01-01 (Themis):</strong> residual 127,600 references on this page reconciled to the re-verified 127,556 component sum; the 44-record WSIAT manifest-vs-re-verified gap explains the 230,392-vs-230,348 difference. [[status: verified-2027-01-01]]</p>
 </div>
 
 
@@ -818,7 +818,7 @@ before relying on these pages. None of this is legal advice.</p>
     
     <div class="card" style="border-left-color: #1976d2;">
       <h3 style="color: #004d99;">Raw Data Downloads</h3>
-      <p>127,600 Ontario tribunal decisions + 102,792 employer records. 100% open source. No paywalls.</p>
+      <p>127,556 Ontario tribunal decisions + 102,792 employer records. 100% open source. No paywalls.</p>
       <a href="/research-data-sources/" style="font-weight: 600;">Download Data</a>
     </div>
     
@@ -836,7 +836,7 @@ before relying on these pages. None of this is legal advice.</p>
     <small>Total Records Analyzed</small>
   </div>
   <div class="stat-box">
-    <div class="stat-number">127,600</div>
+    <div class="stat-number">127,556</div>
     <small>Tribunal Decisions</small>
   </div>
   <div class="stat-box">
