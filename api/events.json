@@ -7611,5 +7611,28 @@
     "province": "ON",
     "updatedAt": "2027-01-01T21:25:39.334Z",
     "createdAt": "2027-01-01T21:25:39.334Z"
+  },
+  {
+    "id": "evw-20270101-02",
+    "title": "Dartmouth Veteran Job Fair - Dartmouth Career Fair",
+    "description": "Dartmouth Veteran Job Fair - Dartmouth Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-05",
+    "location": "Dartmouth, Dartmouth, NS",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/dartmouth-veteran-job-fair-dartmouth-career-fair-registration-2006103427354",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-05",
+    "province": "NS",
+    "updatedAt": "2027-01-01T21:29:38.879Z",
+    "createdAt": "2027-01-01T21:29:38.879Z"
   }
 ]
