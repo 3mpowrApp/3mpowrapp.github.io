@@ -7657,5 +7657,28 @@
     "province": "ON",
     "updatedAt": "2027-01-01T21:30:43.876Z",
     "createdAt": "2027-01-01T21:30:43.876Z"
+  },
+  {
+    "id": "evw-20270101-04",
+    "title": "Calgary Veteran Job Fair - Calgary Career Fair",
+    "description": "Calgary Veteran Job Fair - Calgary Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-08",
+    "location": "Calgary, Calgary, AB",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/calgary-veteran-job-fair-calgary-career-fair-registration-2006337729157",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-08",
+    "province": "AB",
+    "updatedAt": "2027-01-01T21:31:41.756Z",
+    "createdAt": "2027-01-01T21:31:41.756Z"
   }
 ]
