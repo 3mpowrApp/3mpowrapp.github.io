@@ -7588,5 +7588,28 @@
     "province": "ON",
     "updatedAt": "2027-01-01T01:10:48.424Z",
     "createdAt": "2027-01-01T01:10:48.424Z"
+  },
+  {
+    "id": "evw-20270101-01",
+    "title": "Food Give Thursdays-food bank, get food",
+    "description": "Food Give Thursdays-food bank, get food — via Eventbrite (verify details at source link).",
+    "date": "2027-01-01",
+    "location": "27 Casebridge Ct, Toronto, ON",
+    "category": "info-session",
+    "tags": [
+      "persons-with-disabilities",
+      "advocates"
+    ],
+    "userBases": [
+      "persons_with_disabilities",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/food-give-thursdays-food-bank-get-food-tickets-1988657405834",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-01",
+    "province": "ON",
+    "updatedAt": "2027-01-01T21:25:39.334Z",
+    "createdAt": "2027-01-01T21:25:39.334Z"
   }
 ]
