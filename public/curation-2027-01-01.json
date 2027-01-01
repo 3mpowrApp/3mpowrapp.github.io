@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T19:34:05.878Z",
+  "count": 2,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2027-01-01T19:34:05.875Z"
+    },
+    {
+      "title": "The Canadian Word We Should Gift to the World",
+      "link": "https://thetyee.ca/Culture/2027/01/01/Canadian-Word-Gift-to-the-World/",
+      "description": "‘Toque’ is a cute word for a winter hat. But only people in Canada use it.",
+      "score": 15,
+      "pubDate": "Fri, 01 Jan 2027 08:20:00 +0000"
+    }
+  ]
+}
