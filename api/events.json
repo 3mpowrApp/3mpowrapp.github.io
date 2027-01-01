@@ -7634,5 +7634,28 @@
     "province": "NS",
     "updatedAt": "2027-01-01T21:29:38.879Z",
     "createdAt": "2027-01-01T21:29:38.879Z"
+  },
+  {
+    "id": "evw-20270101-03",
+    "title": "Youth Volunteer Leadership Program",
+    "description": "Youth Volunteer Leadership Program — via Eventbrite (verify details at source link).",
+    "date": "2027-01-07",
+    "location": "The Cross- Cultural Community Services Association ( TCCSA- York Centre), Markham, ON",
+    "category": "community",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/youth-volunteer-leadership-program-tickets-2005713865163",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-07",
+    "province": "ON",
+    "updatedAt": "2027-01-01T21:30:43.876Z",
+    "createdAt": "2027-01-01T21:30:43.876Z"
   }
 ]
