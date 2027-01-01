@@ -7565,5 +7565,28 @@
     "province": "AB",
     "updatedAt": "2026-12-28T18:57:25.519Z",
     "createdAt": "2026-12-28T18:57:25.519Z"
+  },
+  {
+    "id": "evw-20261230-01",
+    "title": "2027 Ottawa Indigenous Student Career Fair (OISCF) - Employer Registration",
+    "description": "2027 Ottawa Indigenous Student Career Fair (OISCF) - Employer Registration — via Eventbrite (verify details at source link).",
+    "date": "2027-01-28",
+    "location": "Algonquin College, Woodroffe Campus, Ottawa, ON",
+    "category": "public-event",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/2027-ottawa-indigenous-student-career-fair-oiscf-employer-registration-tickets-2006724394684",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-28",
+    "province": "ON",
+    "updatedAt": "2027-01-01T01:10:48.424Z",
+    "createdAt": "2027-01-01T01:10:48.424Z"
   }
 ]
