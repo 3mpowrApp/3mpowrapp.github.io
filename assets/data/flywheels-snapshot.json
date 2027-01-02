@@ -1,13 +1,13 @@
 {
-  "total": 3383,
-  "verified": 29,
+  "total": 3417,
+  "verified": 30,
   "by_community": {
-    "disability": 1513,
-    "accessibility": 1091,
-    "injured_workers": 849,
-    "welfare_social": 695,
+    "disability": 1527,
+    "accessibility": 1102,
+    "injured_workers": 860,
+    "welfare_social": 703,
     "elderly": 181,
-    "veterans": 111,
+    "veterans": 112,
     "public_allies": 11,
     "indigenous": 8,
     "vulnerable_communities": 6,
@@ -16,12 +16,12 @@
     "advocates": 1
   },
   "by_jurisdiction": {
-    "CA-ON": 1574,
-    "INTL": 978,
-    "CA-FED": 564,
-    "CA-AB": 198,
+    "CA-ON": 1590,
+    "INTL": 987,
+    "CA-FED": 570,
+    "CA-AB": 199,
     "CA-BC": 26,
-    "CA-MB": 12,
+    "CA-MB": 14,
     "CA-ATL": 10,
     "CA-YT": 5,
     "CA-NT": 5,
@@ -31,17 +31,19 @@
     "CA-NL": 1
   },
   "by_source": {
-    "x": 2892,
+    "x": 2925,
     "news": 286,
     "reddit": 171,
     "manual_curation": 22,
     "wsib-research-dossier": 9,
-    "athena_sprint": 3
+    "athena_sprint": 3,
+    "gov_registry": 1
   },
   "by_classification": {
     "unclassified": 2505,
-    "community_reported_experience": 822,
-    "unverified_signal": 56
+    "community_reported_experience": 855,
+    "unverified_signal": 56,
+    "verified_primary_source": 1
   },
   "withheld_by_classification": {
     "unclassified": 418,
@@ -49,412 +51,414 @@
   },
   "recent": [
     {
-      "id": "750205152275",
+      "id": "8fb43b798de8",
       "source": "x",
-      "title": "@mobinfiltrator appeal the STD claim, esp if WSIB hasnt determined whether the injury is compensable yet. STD may provide coverage while the WSIB claim is pending. your wife can open a WSIB claim by s",
+      "title": "@mobinfiltrator You’ll also need the doctors report wsib form 8 . Good luck",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/clau_0821/status/2138614006139203743",
+      "url": "https://x.com/dennisjubb/status/2138852695834329385",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "9316408925b4",
+      "id": "b8faa523d8aa",
       "source": "x",
-      "title": "@mobinfiltrator Please also make a call (email) OHS. They can explain psychological safety. WSIB will accept this claim for that, as I am doubtful Sabina’s injuries prevent her from working. Ensure he",
+      "title": "@mobinfiltrator An employer cannot refuse to file a WSIB Form 7 after a workplace assault if reporting requirements are met. The worker can file Form 6 directly with WSIB, even if the employer refuses",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/AngryLemonWater/status/2138453038390202738",
+      "url": "https://x.com/dennisjubb/status/2138852517001785467",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "7b187c39a8c0",
+      "id": "f49684b0efe4",
       "source": "x",
-      "title": "@mobinfiltrator Occupational Health and Safety should be informed. And WSIB!!! That’s a given!!! Regardless of the physical abuse (and it is) there is a matter of being ‘psychologically safe’ in a wor",
+      "title": "Our 2026 in review: Bill 105, major changes at the WSIB, our year at the Tribunal, and what to watch in 2027. Have your say on proposed LOE benefit changes by Jan 23. https://t.co/rwHlwxXOYO",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/AngryLemonWater/status/2138441438811791383",
+      "url": "https://x.com/ZareParalegal/status/2138718656930394425",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "89e5091c09af",
+      "id": "0611dd5553d4",
       "source": "x",
-      "title": "@mobinfiltrator WSIB report needs to be filed even if the claim is denied",
+      "title": "I had shoulder surgery and a custody trial scheduled for the same date. Guess which one I chose to attend?  They fucked me anyways.   @fordnation @WSIB https://t.co/WMpIEfNIDM",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/Bruins6477/status/2138440914192499024",
+      "url": "https://x.com/G_Tarded69420/status/2138716276411207936",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "5b084b67f6c3",
+      "id": "d8178ea8f88f",
       "source": "x",
-      "title": "𝗗𝗢𝗡'𝗧 𝗙𝗢𝗥𝗚𝗘𝗧! The Workers’ Compensation Board has adopted changes to deposition fees and procedures, effective 𝗝𝗮𝗻𝘂𝗮𝗿𝘆 𝟭, 𝟮𝟬𝟮𝟳.​​  #MEDTRX #WorkersCompensation #WorkersComp #DepositionFees #MedicalBil",
+      "title": "@jamiewestndp Jobs that involve personal protective equipment and WSIB aren’t white-collar.",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2027-01-01",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/cee_gee_0/status/2138691151351947722",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "c000331c9ed8",
+      "source": "x",
+      "title": "BREAKING: Personal information hack at Workers Compensation Board; another confirmation that when your bank’s hack forces you onto digital currency, it’s inevitable and necessary: experts  https://t.c",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/KeyOfBart/status/2138775717265522702",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "ee2c72506ec8",
+      "source": "x",
+      "title": "WCB Confirms Cyberattackers Shared Personal Information https://t.co/0ZlzwvuHPn",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "INTL",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/medtrx_rcm/status/2138424900365004899",
+      "url": "https://x.com/ChrisDca/status/2138757444062880148",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "248a6c73dac4",
+      "id": "31b2245abb84",
       "source": "x",
-      "title": "long time no see🤓  #odsp #orv  #bjd #bjdcos https://t.co/MWNUhrNkD4",
+      "title": "Wasp claims Workers Compensation Board of Manitoba, threatening to publish data on 10 January 2027. No volume or samples disclosed. Reference: https://t.co/3f7ADT2uLv #Ransomware #DataBreach #ThreatIn",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-MB",
+      "date": "2027-01-01",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/sathishdatwit/status/2138738622442459620",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "6fb19ee6604d",
+      "source": "x",
+      "title": "The Workers Compensation Board of Manitoba says cyberattackers shared personal information without permission.  The board confirmed this on December 31.  It says it has engaged the Winnipeg Police Ser",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-MB",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/Evolutionskymap/status/2138735685775290818",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "bd0bd53dbd36",
+      "source": "x",
+      "title": "Tennessee Workers' Comp. Appeals Board, Dec. 30, Valentine v. Volkswagen: a pro se appellant omitted the AI-use disclosure the Board's standing order requires. Appeal held frivolous; fees declined thi",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2027-01-01",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/JudicialAiStd/status/2138642138552250575",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "63e55118f419",
+      "source": "x",
+      "title": "Yes—anyone can still submit an application for Ontario Works (OW) or the Ontario Disability Support Program (ODSP), though most people in the excluded categories will now be denied. [1] (https://t.co/",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
-        "knowledge"
+        "evidence"
       ],
-      "url": "https://x.com/gryregeneration/status/2138588983479456049",
+      "url": "https://x.com/KenneyRoss75084/status/2138668977899335882",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "e8f72f80e2bc",
+      "id": "e4daa56f4d6b",
       "source": "x",
-      "title": "@Victoria59L @ClanCollector You already have to show proof of immigration status for OW and ODSP",
+      "title": "social anxiety is a reason many are on it  can't deal with people get a DR to sign off and 1200$ month bit more depends on disability benefits   I was on ODSP  (Ontario disability support program)i wa",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/JTkksmom/status/2138513954662199769",
+      "url": "https://x.com/qweqwe669/status/2138685989639827697",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "bd1c422af585",
+      "id": "6eb9b25742b5",
       "source": "x",
-      "title": "@RobCerjanec I’m on ODSP and my wife is with a disability that prevents work, I’m not stealing. The social contract has been broken by the Federal Liberals as well. A failed Canadian Disability benefi",
+      "title": "Like, ODSP account is on hold.  There was a fucking mystery transaction of $75.45 that doesn't even show in the bank's site.  Like what else is going to happen? Am I gonna get hit by a car? If anythin",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/Daytime_Baller/status/2138513451320590573",
+      "url": "https://x.com/TheFearsomeRat/status/2138874582941720628",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "7d99c5c6cdde",
+      "id": "fb007f1cff42",
       "source": "x",
-      "title": "ODSP mom praying for help with food goal $50 and $20 for some underwear desperately needed but any amount helps e-transfer panther226@hotmail.com pls repost @nejsnave @mutualaidinca @Ciel2114 @MamaSty",
+      "title": "MY ODSP ACCOUNT IS ON HOLD AS WELL.  FUCK ME.",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/JTkksmom/status/2138496357761466524",
+      "url": "https://x.com/TheFearsomeRat/status/2138867204229845363",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "d4489c4eec74",
+      "id": "b12ab9481445",
       "source": "x",
-      "title": "Raising in MLA's living allowance/rental costs, while stealing the Canada Disability Benefit off our ADAP amounts. ADAP itself is an Ableist Nightmare/Fascist Daydream of punching down on the most vul",
+      "title": "The guy on ODSP I offered a discount to if he ever wanted/could afford to come back. Bc he was respectful &amp; didn't use his situation to try &amp; leverage anything out of me.",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/emmanuelmousse1/status/2138808390830706735",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "048a335fe6e0",
+      "source": "x",
+      "title": "Like you don't think I'd like to spend NYE w someone rather than being home alone answering your entitled ass? Jesus! I once had a client that was on ODSP. (idk how he managed it but) he paid me my fu",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/emmanuelmousse1/status/2138808387114508326",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "6abe4a6696bb",
+      "source": "x",
+      "title": "@alleria_eh Cool.  Make sure you also use the free MAID coupon they send when they cut your ODSP off in March. It's coming... 🤣",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2027-01-01",
+      "flywheels": [
+        "collective_action"
+      ],
+      "url": "https://x.com/IvarCloudEye/status/2138775883250819336",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "b111980c918e",
+      "source": "x",
+      "title": "FIX the DAMN BENEFIT! (Canada Disability Benefit) - lets REMOVE BARRIERS for 60% of the 1.5 MILLION medically assessed &amp; designated Persons With Disabilities...AND, lets provide  up to $1000/mo as",
       "communities": [
         "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/BSwirlsi/status/2138620169861935504",
+      "url": "https://x.com/AShoutAbout/status/2138790320544547173",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "c43d0f4c38ce",
+      "id": "9a3bff86390c",
       "source": "x",
-      "title": "🍁 Service Canada has updated its CPP disability information for 2027, listing a maximum monthly benefit of $1,810.76 and an October 2026 average of $1,246.37.  🍁 Get full details here 👇 https://t.co/J",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/ctcnewsca/status/2138562594734473472",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "6f5ff839d0d1",
-      "source": "x",
-      "title": "Now let's FIX the DAMN BENEFIT! (Canada Disability Benefit) - lets REMOVE BARRIERS for 60% of the 1.5 MILLION medically assessed &amp; designated Persons With Disabilities...AND, lets provide $1000/mo",
+      "title": "@PMcanadien FIX the DAMN BENEFIT! (Canada Disability Benefit) - lets REMOVE BARRIERS for 60% of the 1.5 MILLION medically assessed &amp; designated Persons With Disabilities...AND, lets provide  up to",
       "communities": [
         "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/AShoutAbout/status/2138438957423906945",
+      "url": "https://x.com/AShoutAbout/status/2138790293915005191",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "619d9dbf7a23",
+      "id": "ce1ae52973b9",
       "source": "x",
-      "title": "Now let's FIX the DAMN BENEFIT! (Canada Disability Benefit) - lets REMOVE BARRIERS for 60% of the 1.5 MILLION medically assessed &amp; designated Persons With Disabilities...AND, lets provide $1000/mo",
+      "title": "I haven't been able to get the Canada Disability Benefit b/c I didn't have a family Dr./NP for years, and the government funded (to the tune of millions) so-called \"benefits navigator\" services quite ",
       "communities": [
         "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/AShoutAbout/status/2138438826754445486",
+      "url": "https://x.com/AnhedoniaOakley/status/2138751605604540828",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "a756a7f63763",
+      "id": "48e122c1dd38",
       "source": "x",
-      "title": "@Patriciajtw1 @RantingTexan Plus like I also just told Elon ripping off the “ALBERTA AISH” program that’s welfare for a whopping $1800.00 a month!😱😡😡😡😡🤷‍♀️😡😡😡😡😡😡",
+      "title": "@shafqatalimp My 2027 won't have any if those things unless we fix the Canada Disability Benefit. Still waiting to hear from your office on next meeting with you and others.   Happy new year.",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/ImperfectaJames/status/2138712597952336040",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "c4a3b3a54083",
+      "source": "x",
+      "title": "Fair worry. I haven't seen anything official saying AISH or ADAP payments are affected. The province still lists Tuesday, January 26, 2027 as the next payment date: https://t.co/cxpa0ryuwq. If anythin",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-AB",
+      "date": "2027-01-01",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/zacharyweeks/status/2138701172378599493",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "08c96f046553",
+      "source": "x",
+      "title": "Heading into 2027, PEI is still one of only two provinces without accessibility standards laws. Islanders with disabilities shouldn't have to keep working around everyday barriers on their own when ei",
       "communities": [
         "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/carol571968/status/2138351727107781020",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "8e26daa3f217",
-      "source": "x",
-      "title": "Now In The Archives: How The FDIC Scales Digital Accessibility With ServiceNow, A Section 508 Best Practices Webinar From The U.S. Access Board | By Dr. Kirk Adams | Courtesy Of The PWD Media Co-Op 🔗 ",
-      "communities": [
         "accessibility"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "flywheels": [
-        "evidence"
+        "knowledge"
       ],
-      "url": "https://x.com/barrierfreeca/status/2138357003684638928",
+      "url": "https://x.com/Jonathan_Dunphy/status/2138813611619578300",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "4b09e853a3bd",
+      "id": "b71a258aadeb",
       "source": "x",
-      "title": "These are the questions we need answered    #AlanRitchson #ASL #WholesomeMoment #Accessibility #BehindTheScenes https://t.co/wjwmMyWTD6",
+      "title": "Globalists kinda slipped up by admitting a distinction between Starshield and Starlink, and then trying to claim that the lack of military accessibility of one... undermines the other?   Canada Tried ",
       "communities": [
+        "veterans",
         "accessibility"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/FANEXPOCANADA/status/2138304104074035557",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "5b0cebae445b",
-      "source": "x",
-      "title": "Agency Agents is a staffing agency made of prompt files: 284 specialist personas from front-end developers to accessibility experts, each with its own process, deliverables and success metrics. A desk",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/ainotesus/status/2138620970185138306",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "a0c6e003d87d",
-      "source": "x",
-      "title": "2026 was special because you were part of our journey! 💙  Here's to more possibilities, greater financial accessibility, and milestones together.  Thank you for choosing Lenditt and borrowing responsi",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/lendittfinserv/status/2138616989749018845",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "4fffbbd6a728",
-      "source": "x",
-      "title": "A coding test should not need access to every file on your Mac.  HackerRank's desktop app reportedly wouldn't start one candidate's test without Full Disk Access, Screen Recording and Accessibility.  ",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/andrin0ff/status/2138601545662926921",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "c0954a04ec54",
-      "source": "x",
-      "title": "Would you give a coding test full disk access to your Mac?  HackerRank's desktop app won't start a 90 min test until you allow screen recording, accessibility and full disk access.  I get that they wa",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/AntiNegation/status/2138587982781129100",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "4275e8149763",
-      "source": "x",
-      "title": "Samsung continues to make technology exciting and accessible. The #GalaxyZFold8 and #GalaxyS26Ultra are perfect examples of innovation in action! #SamsungPakistan",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Slient_hafsa/status/2138619162620518622",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "8e0e48e3a9f6",
-      "source": "x",
-      "title": "Three prominent #disability advocates have weighed in on wheelchair accessibility and Waymo as part of my ongoing reporting and advocacy.  Ian Mackay (@iansride2016), Executive Director of Ian’s Ride:",
-      "communities": [
-        "disability",
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-31",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/KelseyBrickl/status/2138456665498259774",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "133cce137e42",
-      "source": "x",
-      "title": "@shafqatalimp Delivering results @WSIB's sinecure successfully ripped off the 6-billion-dollar surplus of the backs of the disabled now it's the PROCEEDS OF GOVERMENT CRIMES. It was good to hear WSIB ",
-      "communities": [
-        "disability",
-        "injured_workers"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/DaveOakes2022/status/2138153956509647078",
+      "url": "https://x.com/Andrew_W_Stout/status/2138727483629519126",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "c5e53157c619",
+      "id": "21e6c3be291c",
       "source": "x",
-      "title": "@Bigfoot_speaks Happened at work. Approved WSIB coverage. I start tomorrow.",
+      "title": "15 people helped shape 2026 in Toronto and across Canada, from pushing for supportive housing and accessibility to the first Canadian to fly around the Moon and Canada's first point at a men's World C",
       "communities": [
-        "injured_workers"
+        "accessibility"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "flywheels": [
-        "evidence"
+        "knowledge"
       ],
-      "url": "https://x.com/MattsGottaNo/status/2138016305651519685",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "66798fb2b075",
-      "source": "x",
-      "title": "@6ixbuzztv The corrupt @WSIB doesn't approve anything.  @fordnation should really fire that incompetence insurance that protects employers while abusing injured employees. And that constitutes discrim",
-      "communities": [
-        "injured_workers"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-30",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/GeorgeArianitis/status/2138011932506435655",
+      "url": "https://x.com/toronto_culture/status/2138704270937788845",
       "classification": "community_reported_experience",
       "confidence": "low"
     }
   ],
-  "generated": "2026-12-31"
+  "generated": "2027-01-01"
 }
