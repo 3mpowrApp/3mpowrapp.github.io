@@ -6,7 +6,7 @@ tags: [community, holidays, accessibility]
 categories: [community]
 excerpt: "Season's greetings from all of us at 3mpwrApp — in English and en français. However you celebrate, however you rest: you belong here."
 card_image: /assets/images/cards/christmas-holidays-card-2026.jpg
-image_alt: "Festive 3mpwrApp greeting card on a white background with a green border, decorated with red and green Christmas elements including a small tree and a red ornament. The text 'Merry Christmas and Happy Holidays' appears on the card, along with a quote from Lissa Beaulieu, founder of 3mpwrApp, and the 3mpwrApp logo."
+image_alt: "A white holiday card with pine branches, ornaments and trees, and the 3mpwrApp logo. The card text reads 'Merry Christmas,' 'Systems not built for you, not alone,' and 'Rest allowed,' signed Lissa, founder, 3mpwrapp.ca."
 ---
 
 ## Merry Christmas & Happy Holidays 🎄
@@ -24,7 +24,7 @@ Thank you for building this community with us — every story shared, every even
 Rest well. Be gentle with yourself. We're here in 2027, same as always.
 
 <div class="card-art">
-  <img src="{{ '/assets/images/cards/christmas-holidays-card-2026.jpg' | relative_url }}" alt="Festive 3mpwrApp greeting card on a white background with a green border, decorated with red and green Christmas elements including a small tree and a red ornament. The text 'Merry Christmas and Happy Holidays' appears on the card, along with a quote from Lissa Beaulieu, founder of 3mpwrApp, and the 3mpwrApp logo." width="905" height="1280" loading="lazy">
+  <img src="{{ '/assets/images/cards/christmas-holidays-card-2026.jpg' | relative_url }}" alt="A white holiday card with pine branches, ornaments and trees, and the 3mpwrApp logo. The card text reads 'Merry Christmas,' 'Systems not built for you, not alone,' and 'Rest allowed,' signed Lissa, founder, 3mpwrapp.ca." width="905" height="1280" loading="lazy">
 </div>
 
 ---
@@ -44,7 +44,7 @@ Merci de bâtir cette communauté avec nous — chaque histoire partagée, chaqu
 Reposez-vous bien. Soyez doux avec vous-mêmes. Nous sommes là en 2027, comme toujours.
 
 <div class="card-art">
-  <img src="{{ '/assets/images/cards/christmas-holidays-card-2026.jpg' | relative_url }}" alt="Carte de vœux festive de 3mpwrApp sur fond blanc avec bordure verte, décorée d'éléments de Noël rouges et verts, dont un petit sapin et une boule rouge. Le texte « Merry Christmas and Happy Holidays » figure sur la carte, avec une citation de Lissa Beaulieu, fondatrice de 3mpwrApp, et le logo de 3mpwrApp." width="905" height="1280" loading="lazy">
+  <img src="{{ '/assets/images/cards/christmas-holidays-card-2026.jpg' | relative_url }}" alt="Une carte des Fêtes blanche avec des branches de pin, des ornements et des sapins, et le logo 3mpwrApp. Le texte de la carte indique « Merry Christmas », « Systems not built for you, not alone » et « Rest allowed », signé Lissa, fondatrice, 3mpwrapp.ca." width="905" height="1280" loading="lazy">
 </div>
 
-<!-- Alt text drafted by local vision model (moondream via Ollama, 2027-01-02); verify wording of card text and names before final. -->
+
