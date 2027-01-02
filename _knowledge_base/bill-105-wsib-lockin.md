@@ -2,7 +2,7 @@
 layout: page
 title: "Bill 105 — WSIB Lock-In Removal (Ontario)"
 permalink: /knowledge-base/bill-105-wsib-lockin/
-lastUpdated: 2026-12-16
+lastUpdated: 2027-01-02
 ---
 
 # Bill 105: WSIB "Lock-In" Removal (Ontario), 2026
@@ -92,6 +92,33 @@ Our analysis of **98,992 WSIAT decisions (2020–2026)** shows the systemic patt
 
 ---
 
+## 🔔 Next chapter: the Dec 10 consultation (proposal 55897) — comments due **Jan 23, 2027**
+
+The **same day** Schedule 9 was deleted, the Ministry of Labour opened a consultation on possible future changes to the same WSIB rules: [Proposal 55897](https://www.regulatoryregistry.gov.on.ca/proposal/55897) (Proposal No. 26-MLITSD012), verified live 2027-01-01. It is a **consultation on possible future policy — not law, not a bill, not a regulation.** Nothing changes any current claim; any change still needs a future bill.
+
+**The four topics (registry wording, verbatim in substance):**
+
+1. Raising LOE from **85% to 90%** "in specified circumstances"
+2. Paying LOE **past age 65** "in specified circumstances"
+3. "**Additional exceptions** to the lock-in review exceptions" to allow reviews after the 72-month mark
+4. Enabling/requiring WSIB to **offset specified collateral benefits** "in specified circumstances"
+
+**Read the wording carefully: every topic hangs on "specified circumstances" that are not specified.** Whether 90% means new claims only or existing claims, whether lock-in exceptions could *reduce* benefits or only increase them, and which collateral payments would be offset — none of that is on the registry summary. (A 7-page consultation paper is attached to the posting but is download-only.)
+
+**Precision points (so your comment or post can't be picked apart):**
+
+- "Locked in means never reviewed again" is **overstated** — the lock-in was never absolute: unreported changes, fraud, and significant deterioration can already reopen claims (Office of the Worker Adviser). The real value of lock-in is **finality**: no ordinary reassessment of earning capacity, work income, or CPP-D after month 72.
+- Schedule 9 had **partial grandfathering** — it would have eliminated the lock-in for anyone not yet past 72 months (including people at month 60), while those already past it kept current rules. The current consultation summary says **nothing at all about transition** — that silence is verifiable; demanding explicit grandfathering is the ask.
+- The 90% rate would be the **first LOE increase in 30 years** (reversing the 1998 cut to 85%) — a real gain the government is dangling alongside the lock-in risk. Adequacy **and** security, not either/or.
+
+**The top-up trap (why "just take the 90%" can be a zero-sum deal):** under the as-introduced model, a **100%-of-pre-injury-earnings ceiling** with offset of "prescribed payments" could claw back employer top-ups. Example (full LOE, $1,000/week pre-injury): today $850 LOE + $150 top-up = $1,000; at 90% with the ceiling, $900 + $150 = $1,050 → $50 offset — the cheque stays $1,000 and the WSIB or the employer saves. Which payments count, mandatory vs discretionary, and timing are all unspecified. **Schedule 2 employers** (individually liable for their own former workers' full claim costs) would save directly from post-lock-in reviews — a financial interest in reviewing their own former workers that any new trigger must not reward.
+
+**How to comment — safely:** guest submissions accepted, **no name required, email optional**, 32,767 characters, attachments allowed. **Do not include claim numbers, names, employers, or medical details** — submissions can be disclosed under FIPPA. Answer each numbered question in the consultation paper by its number, then add a transition/definitions/costing section even if unasked.
+
+**What to demand:** any new lock-in exception defined **in legislation** (trigger, threshold, frequency cap, who initiates, burden of proof); explicit **grandfathering** for anyone locked in or approaching it; no reduction based solely on accommodated-job earnings or collateral receipt; the **collateral list published before any bill**; net-of-tax design; 90% for existing recipients or a stated costing (the registry admits **no compliance-cost estimates exist yet**); and an **extension** — a 44-day window over the holidays is not adequate consultation.
+
+Further reading: [IWC's consultation alert page](https://injuredworkersonline.org/consultation-on-proposed-changes-to-loss-of-earning-benefits) · [CBC: Schedule 9 dropped](https://www.cbc.ca/news/canada/toronto/injured-workers-ontario-bill-105-wsib-9.7451445) · [IWC May 2026 submissions](https://injuredworkersonline.org/documents/iwc-submissions-to-the-minister-re-bill-105-schedule-9/) · [Mathews Dinsdale (employer-side mechanics)](https://mathewsdinsdale.com/ontario-government-proposes-increase-in-wsib-loe-benefit-rate-and-elimination-of-cutoff-past-age-65/)
+
 ## 🔗 Related
 
 - [Bill 86: Meredith Act (what comprehensive reform looked like)](/knowledge-base/bill-86-meredith-act/)
@@ -102,7 +129,8 @@ Our analysis of **98,992 WSIAT decisions (2020–2026)** shows the systemic patt
 
 ## 📚 Advocacy Action (quick links)
 
-- **Time-sensitive (by Fri Nov 13, 2026):** Endorse the IWC/coalition letter to WSIB on Bill 105 *implementation policies* (lock-in, offsets, LOE past 65, transparency). Email **workerscompisaright@gmail.com** with subject **Bill 105 Letter Endorsement** (org name + contact; logo optional). Details: https://iwclc.org/iwc-news/
+- **Time-sensitive (NEW — by Fri Jan 23, 2027):** Comment on the WSIB LOE consultation (proposal 55897) — see the consultation section above. Guest comments, no name required.
+- **Closed (was by Fri Nov 13, 2026):** Endorsement window for the IWC/coalition letter to WSIB on Bill 105 *implementation policies* (lock-in, offsets, LOE past 65, transparency). Details: https://iwclc.org/iwc-news/
 - **ONIWG / lobby kit:** https://injuredworkersonline.org/bill-105-lobby-kit/
 - **UFCW e-action (tell your MPP):** https://ufcw175.com/bill-105-stand-up-for-injured-workers/
 - **IWC Submissions on Schedule 9:** https://injuredworkersonline.org/documents/iwc-submissions-to-the-minister-re-bill-105-schedule-9/
