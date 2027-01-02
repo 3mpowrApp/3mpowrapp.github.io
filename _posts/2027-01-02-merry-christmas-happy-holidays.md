@@ -29,7 +29,7 @@ Rest well. Be gentle with yourself. I'm here in 2027, same as always.
 
 ---
 
-## Joyeux Noël et Bonnes Fêtes 🎄 (FR — vérification par Lissa à venir)
+## Joyeux Noël et Bonnes Fêtes 🎄
 
 De ma part — Lissa Beaulieu, fondatrice de 3mpwrApp — pour chaque travailleur blessé, chaque personne en situation de handicap, chaque aidant, chaque vétéran et chaque allié de notre communauté :
 
