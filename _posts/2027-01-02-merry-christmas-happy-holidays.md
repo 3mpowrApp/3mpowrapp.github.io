@@ -4,7 +4,7 @@ title: "Merry Christmas & Happy Holidays from 3mpwrApp — Joyeux Noël et Bonne
 date: 2027-01-02
 tags: [community, holidays, accessibility]
 categories: [community]
-excerpt: "Season's greetings from all of us at 3mpwrApp — in English and en français. However you celebrate, however you rest: you belong here."
+excerpt: "Season's greetings from Lissa Beaulieu, founder of 3mpwrApp — in English and en français. However you celebrate, however you rest: you belong here."
 card_image: /assets/images/cards/christmas-holidays-card-2026.jpg
 image_alt: "A white holiday card with pine branches, ornaments and trees, and the 3mpwrApp logo. The card text reads 'Merry Christmas,' 'Systems not built for you, not alone,' and 'Rest allowed,' signed Lissa, founder, 3mpwrapp.ca."
 ---
